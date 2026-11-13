@@ -29,6 +29,7 @@
 
 // global function declarations
 LRESULT CALLBACK WndProc(HWND, UINT, WPARAM, LPARAM); // declaration
+void drawBharat(float startX, float startY);
 
 // global variable declarations
 HWND ghwnd = NULL;
@@ -410,6 +411,37 @@ void Resize(int width, int height)
 	glLoadIdentity();
 }
 
+void drawBharat(float startX, float startY)
+{
+	// variable declarations
+	float currentX    = startX;
+	float charSpacing = 0.070f;
+
+	// code
+	// 'B'
+	drawB(currentX, startY);
+	currentX += 0.24f + charSpacing;
+
+	// 'H'
+	drawH(currentX, startY);
+	currentX += 0.24f + charSpacing;
+
+	// 'A'
+	drawA(currentX, startY);
+	currentX += 0.25f + charSpacing;
+
+	// 'R'
+	drawR(currentX, startY);
+	currentX += 0.24f + charSpacing;
+
+	// 'A'
+	drawA(currentX, startY);
+	currentX += 0.25f + charSpacing;
+
+	// 'T'
+	drawT(currentX, startY);
+}
+
 void Render()
 {
 	// code
@@ -420,7 +452,7 @@ void Render()
 	
 	glRotatef(-45.0f, 0.0f, 1.0f, 0.0f);
 	glRotatef(-10.0f, 1.0f, 0.0f, 0.0f);
-	drawA(0.1f, 0.1f);
+	drawBharat(-0.905f, -0.20f);
 	
 	// 2 Double Buffring
 	SwapBuffers(ghdc);
