@@ -1,0 +1,5 @@
+#include "OGL.h"
+
+MYCHAKARAICON ICON Chakara.ico
+IDWAVE_ANAAMVEERAJITHEJAHALA WAVE Anaam_Veera_Jithe_Jahala.wav
+
