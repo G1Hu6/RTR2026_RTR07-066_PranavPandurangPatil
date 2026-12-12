@@ -227,7 +227,7 @@ LRESULT CALLBACK WndProc(HWND hwnd, UINT iMsg, WPARAM wParam, LPARAM lParam) // 
 					ppp_iCountOfPoints += 1;
 					break;
 				case VK_SUBTRACT: // +
-                                case VK_OEM_MINUS: // Shift + '+'
+                case VK_OEM_MINUS: // Shift + '+'
                                         if(ppp_iCountOfPoints > 0)
 						ppp_iCountOfPoints -= 1;
                                         break;
